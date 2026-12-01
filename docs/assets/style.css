@@ -28,7 +28,17 @@ a:hover { text-decoration: underline; }
   font-size: 0.82rem;
   margin: 0 0 1.15rem;
 }
-.home a { color: var(--muted); }
+.home a {
+  display: inline-block;
+  color: var(--fg);
+  background: #14181c;
+  border: 1px solid var(--line);
+  padding: 0.38rem 0.85rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.home a::before { content: "← "; }
+.home a:hover { text-decoration: none; filter: brightness(1.12); }
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(16.8rem, 1fr));
@@ -61,14 +71,32 @@ a:hover { text-decoration: underline; }
 .card .acts a { margin-right: 0.9rem; }
 .langs {
   font-family: system-ui, sans-serif;
-  font-size: 0.78rem;
-  letter-spacing: 0.04em;
+  font-size: 0;
   color: var(--muted);
   margin-bottom: 2.25rem;
-  line-height: 1.8;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
 }
-.langs a { color: var(--muted); }
-.langs strong { color: var(--fg); font-weight: 600; }
+.langs a,
+.langs strong {
+  display: inline-block;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+  color: var(--fg);
+  background: #14181c;
+  border: 1px solid var(--line);
+  padding: 0.32rem 0.7rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.langs a:hover { text-decoration: none; filter: brightness(1.12); }
+.langs strong {
+  font-weight: 600;
+  color: var(--accent);
+  border-color: var(--accent);
+}
 .kicker {
   font-family: system-ui, sans-serif;
   font-size: 0.72rem;
