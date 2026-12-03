@@ -34,4 +34,6 @@ This is not a studio. This is not an app that improves your shot. If you want a 
 
 **[Download CoreCamera](https://github.com/stanochillart/CoreCamera/releases/download/v1.6/CoreCamera-1.6.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)

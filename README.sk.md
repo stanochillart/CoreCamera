@@ -34,4 +34,6 @@ Nie je to ateliér. Nie je to aplikácia, ktorá ti záber vylepší. Ak chceš 
 
 **[Stiahnuť CoreCamera](https://github.com/stanochillart/CoreCamera/releases/download/v1.6/CoreCamera-1.6.apk)**
 
+Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
