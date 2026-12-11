@@ -122,6 +122,7 @@ h1 {
   color: var(--muted);
   margin: 0 0 2rem;
 }
+.gh-stats:empty { display: none; }
 .dl {
   display: inline-block;
   font-family: system-ui, sans-serif;
