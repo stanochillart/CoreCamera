@@ -4,7 +4,7 @@
 
 ### Press the shutter. Wait. The photograph develops.
 
-**[Download](https://github.com/stanochillart/CoreCamera/releases/download/v1.6/CoreCamera-1.6.apk)** · Android 8.0+ · no account · no ads
+**[Download](https://github.com/stanochillart/CoreCamera/releases/download/v1.7/CoreCamera-1.7.apk)** · Android 8.0+ · no account · no ads
 
 ---
 
@@ -32,7 +32,7 @@ This is not a studio. This is not an app that improves your shot. If you want a 
 
 ---
 
-**[Download CoreCamera](https://github.com/stanochillart/CoreCamera/releases/download/v1.6/CoreCamera-1.6.apk)**
+**[Download CoreCamera](https://github.com/stanochillart/CoreCamera/releases/download/v1.7/CoreCamera-1.7.apk)**
 
 Pro bono (free of charge). Source is not published. See LICENSE.
 

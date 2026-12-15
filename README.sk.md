@@ -4,7 +4,7 @@
 
 ### Stlač spúšť. Počkaj. Fotografia sa vyvoláva.
 
-**[Stiahnuť](https://github.com/stanochillart/CoreCamera/releases/download/v1.6/CoreCamera-1.6.apk)** · Android 8.0+ · bez účtu · bez reklám
+**[Stiahnuť](https://github.com/stanochillart/CoreCamera/releases/download/v1.7/CoreCamera-1.7.apk)** · Android 8.0+ · bez účtu · bez reklám
 
 ---
 
@@ -32,7 +32,7 @@ Nie je to ateliér. Nie je to aplikácia, ktorá ti záber vylepší. Ak chceš 
 
 ---
 
-**[Stiahnuť CoreCamera](https://github.com/stanochillart/CoreCamera/releases/download/v1.6/CoreCamera-1.6.apk)**
+**[Stiahnuť CoreCamera](https://github.com/stanochillart/CoreCamera/releases/download/v1.7/CoreCamera-1.7.apk)**
 
 Pro bono (zadarmo). Zdroják sa nepublikuje. Pozri LICENSE.
 
